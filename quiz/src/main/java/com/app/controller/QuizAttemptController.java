@@ -10,7 +10,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/attempts")
-@CrossOrigin(origins = "http://localhost:4200")
+@CrossOrigin(origins = {"http://localhost:4200","http://localhost:5173","http://localhost:3000"})
 public class QuizAttemptController {
 
     private final QuizAttemptService attemptService;

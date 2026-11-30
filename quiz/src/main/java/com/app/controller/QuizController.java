@@ -1,6 +1,7 @@
 package com.app.controller;
 
 import com.app.dto.*;
+
 import com.app.service.QuizService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
@@ -10,7 +11,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/quizzes")
-@CrossOrigin(origins = "http://localhost:4200")
+@CrossOrigin(origins = {"http://localhost:4200","http://localhost:5173","http://localhost:3000"})
 public class QuizController {
 
     private final QuizService quizService;
